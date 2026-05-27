@@ -1,0 +1,37 @@
+1. Reverse a sting without using built-in method in reverse function.(Easy)
+("hello" => "olleh")
+=> s="hello"
+   rev=""
+	for ch in s:     
+	  rev= ch +rev
+ print(rev)
+Dry run 
+#h + ""
+#e + h
+#l + eh
+#l + eh
+#o + lleh
+#olleh
+
+2.check the palindrome string.(Easy)
+=> madam =madam
+
+s = "madam"
+rev =""
+ for i in s:
+  rev =i +rev
+ if s==rev:
+   print("is palindrome")
+ else:
+   print ("not palindrome")
+=> madam =madam
+s= "madam"
+if s== s[ : :-1]:
+    print("palindrome")
+else :
+    print("non-palindrome")
+
+3. Factorial of number(Easy)
+=>number of factorial 5
+
+
