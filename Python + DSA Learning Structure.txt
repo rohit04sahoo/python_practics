@@ -1,0 +1,280 @@
+Python + DSA Learning Structure
+Phase 1: Python Basics (Revision)
+
+You should already know most of these.
+
+✅ Variables
+✅ Data Types
+✅ Input/Output
+✅ Operators
+✅ if-else
+✅ Loops (for, while)
+✅ Functions
+✅ Strings
+✅ Lists
+✅ Tuples
+✅ Sets
+✅ Dictionaries
+✅ List Comprehensions
+✅ Exception Handling
+Phase 2: Time & Space Complexity ⭐
+
+Before solving problems, learn:
+
+What is Algorithm?
+What is Time Complexity?
+What is Space Complexity?
+Big O Notation
+O(1)
+O(log n)
+O(n)
+O(n log n)
+O(n²)
+O(2ⁿ) 
+O(n!)
+
+Practice identifying the complexity of simple programs.
+
+Phase 3: Arrays / Lists
+
+Learn:
+
+Traversing
+Searching
+Insertion
+Deletion
+Updating
+Reverse Array
+Rotate Array
+Remove Duplicates
+Second Largest
+Second Smallest
+Maximum & Minimum
+Prefix Sum
+Sliding Window (Basic)
+
+Practice:
+
+Largest Element
+Second Largest
+Move Zeroes
+Remove Duplicates
+Rotate Array
+Best Time to Buy Stock
+Phase 4: Strings
+
+Learn:
+
+Indexing
+Slicing
+String Methods
+Frequency Count
+Reverse String
+Palindrome
+Anagram
+Character Count
+
+Practice:
+
+Reverse String
+Valid Palindrome
+Valid Anagram
+Longest Common Prefix
+First Unique Character
+Phase 5: Hashing (Dictionary & Set)
+
+Learn:
+
+Dictionary
+Set
+Hash Map
+Hash Set
+
+Practice:
+
+Two Sum
+Contains Duplicate
+Frequency Count
+Intersection of Arrays
+Phase 6: Recursion
+
+Learn:
+
+Base Case
+Recursive Case
+Call Stack
+
+Practice:
+
+Factorial
+Fibonacci
+Sum of Digits
+Reverse String
+Power Function
+Phase 7: Sorting
+
+Learn:
+
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort
+Quick Sort
+
+Understand:
+
+Best Case
+Worst Case
+Time Complexity
+Space Complexity
+Phase 8: Searching
+
+Learn:
+
+Linear Search
+Binary Search
+
+Practice:
+
+Binary Search
+Search Insert Position
+First Bad Version
+Guess Number
+Phase 9: Stack
+
+Learn:
+
+LIFO
+Stack Operations
+
+Implement:
+
+push()
+pop()
+peek()
+is_empty()
+
+Practice:
+
+Valid Parentheses
+Min Stack
+Next Greater Element
+Phase 10: Queue
+
+Learn:
+
+FIFO
+Queue
+Circular Queue
+Deque
+
+Practice:
+
+Implement Queue
+Recent Counter
+Phase 11: Linked List
+
+Learn:
+
+Node
+Head
+Tail
+Singly Linked List
+Doubly Linked List
+
+Practice:
+
+Reverse Linked List
+Middle Node
+Detect Cycle
+Merge Two Lists
+Phase 12: Trees
+
+Learn:
+
+Binary Tree
+Binary Search Tree (BST)
+
+Traversals:
+
+Inorder
+Preorder
+Postorder
+Level Order
+
+Practice:
+
+Maximum Depth
+Same Tree
+Invert Binary Tree
+Phase 13: Heap
+
+Learn:
+
+Min Heap
+Max Heap
+Priority Queue
+
+Practice:
+
+Kth Largest Element
+Top K Frequent Elements
+Phase 14: Graph
+
+Learn:
+
+Graph Representation
+DFS
+BFS
+
+Practice:
+
+Number of Islands
+Clone Graph
+Phase 15: Dynamic Programming (Advanced)
+
+Learn:
+
+Memoization
+Tabulation
+
+Practice:
+
+Climbing Stairs
+House Robber
+Coin Change
+Longest Increasing Subsequence
+Phase 16: Greedy Algorithms
+
+Practice:
+
+Assign Cookies
+Jump Game
+Gas Station
+Phase 17: Backtracking
+
+Practice:
+
+Permutations
+Subsets
+Combination Sum
+N-Queens
+Phase 18: LeetCode Practice
+Easy (50–100 problems)
+
+Focus on:
+
+Arrays
+Strings
+Hashing
+Stack
+Queue
+Medium (100+ problems)
+
+Focus on:
+
+Trees
+Graphs
+Binary Search
+Sliding Window
+Two Pointers

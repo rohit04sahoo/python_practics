@@ -7,12 +7,13 @@ else :
 s = "jake"
 print(s == s[::-1])
 
-s ="madam"
-rev =""
+s ="madamji"
+r =""
 
 for i in s:
-    rev= i + rev
-if s==rev:
+    r= i + r
+    print(r)
+if s==r:
     print("is palindrome")
 else:
     print("not palindrome")
